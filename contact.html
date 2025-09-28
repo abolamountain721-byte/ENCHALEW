@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Your Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Enchalew</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out to me for any inquiries, collaborations, or just to say hello!</p>
+            <div class="contact-info">
+                <p><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                <p><strong>LinkedIn:</strong> <a href="your-linkedin-profile-url" target="_blank">Your LinkedIn Profile</a></p>
+                <p><strong>GitHub:</strong> <a href="your-github-profile-url" target="_blank">Your GitHub Profile</a></p>
+                <!-- Add other social media links if you have them -->
+            </div>
+
+            <!-- Basic Contact Form (requires server-side processing to actually send emails) -->
+            <!-- For a real contact form, you'll need a backend (e.g., Node.js, Python/Flask, PHP) or a third-party service like Formspree, Netlify Forms, etc. -->
+            <form action="YOUR_FORM_SUBMISSION_URL" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <p class="form-note">Note: The contact form requires server-side processing to send emails. For a functional form, you'll need to set this up.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
